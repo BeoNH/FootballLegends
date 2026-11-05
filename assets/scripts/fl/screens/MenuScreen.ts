@@ -11,6 +11,7 @@ import { MatchData } from '../app/MatchData';
 import { Features, isMenu2Skipped } from '../app/Features';
 import { buildWarningPopup } from './TournamentUI';
 import { HistoryPopup, ListPopup, RankPopup } from './ListPopup';
+import { GuidePopup } from './GuidePopup';
 
 /** Nền sân (PlaygroundUI): bg 1400x480 đặt giữa + 2 khung thành (Goals0000 112x145, anchor trái-trên như Phaser). */
 export function buildPlaygroundBg(root: Node): void {
@@ -130,6 +131,13 @@ export class MenuScreen extends MenuBase {
         };
         add('RANK', lastY - 80, rank);
         add('HISTORY', lastY - 160, hist);
+
+        // Nút "?" dưới nút nhạc (40,40) → popup hướng dẫn; tạo popup sau cùng để đè lên trên.
+        const guideBtn = UIKit.iconButton(this.root, 'btn_bg0000', P2C.x(40), P2C.y(110), 1, () => guide.open());
+        guideBtn.name = 'GuideButton';
+        UIKit.label(guideBtn, '?', 'calibri36_white', 0, 0);
+        const guide = new GuidePopup(this.root);
+        guide.init();
     }
 
     protected buttons() {

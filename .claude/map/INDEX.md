@@ -7,7 +7,7 @@ Stack: Cocos 3.8.7 + TS + Box2D builtin (step thủ công) + DragonBones runtime
 |---|---|---|
 | Entry | assets/scripts/FLGameApp.ts | component gốc trên node App; onLoad đăng ký các màn qua ScreenManager.registerAll |
 | App shell | assets/scripts/fl/app | ScreenManager (fade 325ms), Res (atlas/DB/audio + ảnh rời), UIKit, NetworkManager (httpPost → portal, null khi lỗi), Sfx, Storage(fb21_pk+hash), Inventory (mode/team/tournament), MatchData, PlayersData (CLB, skin), Features (ẩn/hiện mode) |
-| Screens | assets/scripts/fl/screens | Preloader, Menu/Menu2 (MenuScreen.ts; Menu có nút RANK/HISTORY → ListPopup.ts: RankPopup/HistoryPopup, API /getRankList /getHistory), RandomState (chọn team/mode), PostMatch, Tournament*, PreMatch, FinalTournament, TournamentUI |
+| Screens | assets/scripts/fl/screens | Preloader, Menu/Menu2 (MenuScreen.ts; Menu có nút RANK/HISTORY → ListPopup.ts: RankPopup/HistoryPopup, API /getRankList /getHistory, GuidePopup.ts (nút ? trên Menu, hướng dẫn chơi)), RandomState (chọn team/mode), PostMatch, Tournament*, PreMatch, FinalTournament, TournamentUI |
 | Gameplay | assets/scripts/fl/game | GameplayScreen, GameCore (fixed 40Hz, slow, goal, timer), Physics (PhysBody API kiểu Phaser), BallObject, PlayerObject, PlayerView (DragonBones/placeholder), Controllers (phím), TouchControls (nút cảm ứng, mobile), AIController2 (bot), GameBuilder, Hud, GameConsts |
 | Assets | assets/resources/{images,dragonbones,sound,fonts} | atlas plist interface/gameplay (offset trim đã sửa), DB player_ske/tex |
 | Spec gốc | .claude/docs/ORIGINAL_SPEC.md | nguồn sự thật: số liệu, toạ độ Phaser, AI, luật |
