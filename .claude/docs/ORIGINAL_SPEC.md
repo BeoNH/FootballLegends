@@ -65,7 +65,7 @@ Space = nút chính (NEXT/PLAY/Resume) trong các màn có phím tắt.
 
 ### 1.4 UI từng màn (logical coords 800x480, trừ ghi chú)
 
-**Preloader**: nền `0x247AF9` 800x480, text "MADPUFFERS 2019©" (style16) canh dưới, "LOADING..." (style48) ở `y = 0.75*height`, hiển thị `Loading N%`. Load: images `0bg_0xs`, `logo_mad`; atlas `interface`; (nền) atlas `gameplay`, `images/texture.png`, json `sk`, `texture`, `Play1`, `Players`, 13 sfx, rồi track nhạc. Xong -> `Menu`, phát nhạc `track`.
+**Preloader**: nền `0x247AF9` 800x480, "LOADING..." (style48) ở `y = 0.75*height`, hiển thị `Loading N%`. Load: images `0bg_0xs`, `logo_mad`; atlas `interface`; (nền) atlas `gameplay`, `images/texture.png`, json `sk`, `texture`, `Play1`, `Players`, 13 sfx, rồi track nhạc. Xong -> `Menu`, phát nhạc `track`.
 
 **Menu (`menu`)**: sidebar (class `MenuSideBar`) `WIDTH 350 x HEIGHT 480`, canh phải: `x = gameWidthLogic - 350`. `addButton`: `x += 175 + 24`, `y += 240`. Nút 226x74:
 - "1 PLAYER" (texYellowSlice) tại (0,-80) => tâm (199, 160)

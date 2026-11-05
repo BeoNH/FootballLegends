@@ -125,7 +125,7 @@ export class MenuScreen extends MenuBase {
         const rank = new RankPopup(this.root);
         const hist = new HistoryPopup(this.root);
         const add = (text: string, y: number, pop: ListPopup) => {
-            UIKit.button(side, { skin: 'green', w: 150, h: 74, text, style: 'calibri30', x, y }, () => pop.open());
+            UIKit.button(side, { skin: 'green', w: 226, h: 80, text, style: 'calibri30', x, y }, () => pop.open());
             pop.init();
         };
         add('RANK', lastY - 80, rank);
@@ -134,7 +134,7 @@ export class MenuScreen extends MenuBase {
 
     protected buttons() {
         const b: { text: string; skin: 'yellow' | 'blue'; click: () => void }[] = [
-            { text: 'PLAYER', skin: 'yellow', click: () => this.chooseMode(0) },
+            { text: 'PLAY GAME', skin: 'yellow', click: () => this.chooseMode(0) },
         ];
         if (Features.twoPlayers) b.push({ text: '2 PLAYERS', skin: 'yellow', click: () => this.chooseMode(1) });
         if (Features.quickMatch) b.push({ text: 'QUICK MATCH', skin: 'blue', click: () => { Inventory.initQuickMatch(); ScreenManager.go('Gameplay'); } });

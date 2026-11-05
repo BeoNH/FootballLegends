@@ -22,7 +22,6 @@ export class PreloaderScreen extends FLScreen {
         };
         mk('LOADING...', 48, P2C.y(0.75 * 480));
         this.pct = mk('0%', 48, P2C.y(0.75 * 480) - 56);
-        mk('MADPUFFERS 2019©', 16, P2C.y(460));
     }
 
     setProgress(p: number): void {
